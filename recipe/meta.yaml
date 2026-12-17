@@ -3,7 +3,7 @@
 
 package:
   name: r-ncar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d9ba11c11138ad1f35f529480d5809279e52bd49ea0e1df6b2058baee26685a6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
